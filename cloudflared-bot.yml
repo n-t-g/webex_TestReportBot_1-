@@ -1,0 +1,14 @@
+# Cloudflare Tunnel Configuration for Webex Bot
+# Auto-generated for webex-bot-tunnel
+
+tunnel: 449fa739-51df-45be-afe5-da63b101c59e
+credentials-file: /home/ntg/.cloudflared/449fa739-51df-45be-afe5-da63b101c59e.json
+
+ingress:
+  - hostname: bot.fimilab.eu
+    service: http://127.0.0.1:5000
+  - service: http_status:404
+
+# Logging
+logfile: /home/ntg/eeas/webex_TestReportBot_1-/cloudflared-bot.log
+loglevel: info
