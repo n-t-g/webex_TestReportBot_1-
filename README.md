@@ -127,14 +127,16 @@ python setup_webhook.py https://abc123.ngrok.io  # Development with ngrok
 
 ```
 webex_TestReportBot_1-/
-├── .env                 # Environment variables (bot token)
-├── .gitignore           # Git ignore file
-├── requirements.txt     # Python dependencies
-├── config.py            # Configuration settings
-├── webex_client.py      # Webex API client functions
-├── app.py               # Main Flask application
-├── setup_webhook.py     # Webhook registration script
-└── README.md            # This file
+├── .env                   # Environment variables (bot token)
+├── .gitignore             # Git ignore file
+├── requirements.txt       # Python dependencies
+├── config.py              # Configuration settings
+├── webex_client.py        # Webex API client functions
+├── app.py                 # Main Flask application
+├── setup_webhook.py       # Webhook registration script
+├── setup_tunnel.sh        # Cloudflare tunnel setup script
+├── cloudflared-bot.yml    # Cloudflare tunnel configuration
+└── README.md              # This file
 ```
 
 ## API Endpoints
